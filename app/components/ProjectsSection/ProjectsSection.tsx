@@ -86,6 +86,16 @@ const projects: Project[] = [
     type: 'team',
     role: 'Frontend Developer — implemented the hero section, About the Game, Features, Reviews, and FAQ sections, Privacy Policy and Terms of Service & animations',
   },
+  {
+    id: 7,
+    title: 'Byteex — Product Landing Page',
+    description:
+      'A pixel-accurate recreation of the Byteex product landing page design (Figma), built as a standard development test task: Next.js front end + Sanity as a headless CMS, version-controlled on GitHub.',
+    image: '/metadata.webp',
+    link: 'https://byteex-rho.vercel.app',
+    githubLink: 'https://github.com/manilchuk/test-task-byteex',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
