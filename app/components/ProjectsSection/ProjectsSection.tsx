@@ -96,6 +96,17 @@ const projects: Project[] = [
     githubLink: 'https://github.com/manilchuk/test-task-byteex',
     type: 'solo',
   },
+  {
+    id: 8,
+    title:
+      'InvoiceFlow — generator for Ukrainian entrepreneurs, freelancers, and small businesses.',
+    description:
+      'Create professional PDF invoices in 30 seconds. No registration fees, no hidden costs.',
+    image: '/invoiceFlow.webp',
+    link: 'https://fopdop.xyz',
+    githubLink: 'https://github.com/manilchuk/invoice-generator',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
