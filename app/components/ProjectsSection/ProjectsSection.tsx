@@ -107,6 +107,16 @@ const projects: Project[] = [
     githubLink: 'https://github.com/manilchuk/invoice-generator',
     type: 'solo',
   },
+  {
+    id: 9,
+    title: 'LearnLingo | Find Your Perfect Language Tutor',
+    description:
+      'Unlock your potential with the best language tutors. Browse, filter, and book trial lessons with experienced teachers online.',
+    image: '/LearnLingo.webp',
+    link: 'https://sweet-choux-2ae5bd.netlify.app',
+    githubLink: 'https://github.com/manilchuk/learnlingo',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
