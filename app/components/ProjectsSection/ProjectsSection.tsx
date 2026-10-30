@@ -117,6 +117,16 @@ const projects: Project[] = [
     githubLink: 'https://github.com/manilchuk/learnlingo',
     type: 'solo',
   },
+  {
+    id: 10,
+    title: 'Read Journey | Track Your Reading Progress',
+    description:
+      'Create your personal library, track reading progress, and discover new books with Read Journey.',
+    image: '/read-journey.webp',
+    link: 'https://read-journey-nu.vercel.app',
+    githubLink: 'https://github.com/manilchuk/read-journey',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
