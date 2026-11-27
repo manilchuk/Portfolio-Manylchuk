@@ -127,6 +127,16 @@ const projects: Project[] = [
     githubLink: 'https://github.com/manilchuk/read-journey',
     type: 'solo',
   },
+  {
+    id: 11,
+    title: 'Medicine Store | A full-stack admin dashboard for a medical store.',
+    description:
+      'It provides authentication, a statistics overview, order management, products CRUD, suppliers management, and customer data with order history.',
+    image: '/medicine-store.webp',
+    link: 'https://medicine-store-swart.vercel.app/',
+    githubLink: 'https://github.com/manilchuk/medicine-store',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
