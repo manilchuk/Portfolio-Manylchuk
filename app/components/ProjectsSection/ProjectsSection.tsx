@@ -137,6 +137,16 @@ const projects: Project[] = [
     githubLink: 'https://github.com/manilchuk/medicine-store',
     type: 'solo',
   },
+  {
+    id: 12,
+    title: 'Cascade Electro | A responsive landing page for an electrical equipment supplier.',
+    description:
+      'It features an interactive 3D product catalog, product details modals, smooth scroll animations, company information, and contact forms with Telegram integration for callback requests.',
+    image: '/cascade-electro.webp',
+    link: 'https://cascade-electro.com.ua',
+    githubLink: 'https://github.com/manilchuk/cascade-electro',
+    type: 'solo',
+  },
 ];
 
 const PROJECTS_PER_PAGE = 4;
